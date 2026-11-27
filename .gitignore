@@ -1,0 +1,23 @@
+# Environment variables (SECRET - never commit)
+.env
+.env.*
+
+# Notes with sensitive hints
+notes.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
